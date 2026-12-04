@@ -10,3 +10,7 @@ This engineering snapshot covers a simulated humanoid carrying a packed golf bag
 The classifier and a majority baseline each predict 11 of 12 held-out outcomes correctly. Both miss the only failed held-out episode. The classifier predicts an eight-placement simulation outcome from scenario settings. The walking controller is a scripted feedback baseline.
 
 [Evidence provenance and replay scope](engineering/m2b/PROVENANCE.md)
+
+## Hardware source
+
+Build the parametric receiver, sleeve and station, replay their quasi-static handoff, and check five cable routes from the [hardware source and tests](engineering/m2b/hardware/README.md).
