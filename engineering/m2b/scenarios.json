@@ -1,0 +1,146 @@
+[
+  {
+    "scenario": "14kg neutral start",
+    "gross_kg": 142.1821454034128,
+    "commanded_placements": 16,
+    "placements": 16,
+    "alternating": true,
+    "stopped": true,
+    "duration_s": 26.714,
+    "forward_m": 2.7086,
+    "terminal_drift_m": 0.0011,
+    "terminal_sole_force_N": [
+      697.8601382333345,
+      696.9464485068659
+    ],
+    "other_ground_contacts": 0,
+    "max_self_contact_N": 0.0,
+    "expected_pass": true
+  },
+  {
+    "scenario": "18kg neutral start",
+    "gross_kg": 146.1821454034128,
+    "commanded_placements": 16,
+    "placements": 16,
+    "alternating": true,
+    "stopped": true,
+    "duration_s": 26.714,
+    "forward_m": 2.7172,
+    "terminal_drift_m": 0.0011,
+    "terminal_sole_force_N": [
+      717.5104458259216,
+      716.5360942492184
+    ],
+    "other_ground_contacts": 0,
+    "max_self_contact_N": 0.0,
+    "expected_pass": true
+  },
+  {
+    "scenario": "18kg rated torque only",
+    "gross_kg": 146.1821454034128,
+    "commanded_placements": 16,
+    "placements": 0,
+    "alternating": true,
+    "stopped": false,
+    "duration_s": 2.096,
+    "forward_m": 0.0599,
+    "terminal_drift_m": 0.0814,
+    "terminal_sole_force_N": [
+      0.0,
+      672.8434947069295
+    ],
+    "other_ground_contacts": 1,
+    "max_self_contact_N": 0.0,
+    "expected_pass": false
+  },
+  {
+    "scenario": "18kg input-shaft inertia",
+    "gross_kg": 146.1821454034128,
+    "commanded_placements": 16,
+    "placements": 3,
+    "alternating": true,
+    "stopped": false,
+    "duration_s": 5.864,
+    "forward_m": 0.4833,
+    "terminal_drift_m": 0.0845,
+    "terminal_sole_force_N": [
+      958.1047289484497,
+      332.71296565167415
+    ],
+    "other_ground_contacts": 1,
+    "max_self_contact_N": 0.0,
+    "expected_pass": false
+  },
+  {
+    "scenario": "18kg 3 degree cross-slope",
+    "gross_kg": 146.1821454034128,
+    "commanded_placements": 16,
+    "placements": 16,
+    "alternating": true,
+    "stopped": true,
+    "duration_s": 22.706,
+    "forward_m": 2.6594,
+    "terminal_drift_m": 0.0013,
+    "terminal_sole_force_N": [
+      715.3192221547863,
+      716.7600520558569
+    ],
+    "other_ground_contacts": 0,
+    "max_self_contact_N": 0.0,
+    "expected_pass": true
+  },
+  {
+    "scenario": "18kg lateral 10 N s push",
+    "gross_kg": 146.1821454034128,
+    "commanded_placements": 16,
+    "placements": 5,
+    "alternating": true,
+    "stopped": false,
+    "duration_s": 7.098,
+    "forward_m": 0.6807,
+    "terminal_drift_m": 0.1052,
+    "terminal_sole_force_N": [
+      0.0,
+      395.6665795351311
+    ],
+    "other_ground_contacts": 1,
+    "max_self_contact_N": 0.0,
+    "expected_pass": false
+  },
+  {
+    "scenario": "18kg drive outage at 7s",
+    "gross_kg": 146.1821454034128,
+    "commanded_placements": 16,
+    "placements": 5,
+    "alternating": true,
+    "stopped": false,
+    "duration_s": 7.194,
+    "forward_m": 0.6924,
+    "terminal_drift_m": 0.0441,
+    "terminal_sole_force_N": [
+      0.0,
+      0.0
+    ],
+    "other_ground_contacts": 1,
+    "max_self_contact_N": 0.0,
+    "expected_pass": false
+  },
+  {
+    "scenario": "18kg full donor mass bracket",
+    "gross_kg": 178.9683012001745,
+    "commanded_placements": 16,
+    "placements": 0,
+    "alternating": true,
+    "stopped": false,
+    "duration_s": 6.22,
+    "forward_m": 0.1066,
+    "terminal_drift_m": 0.0702,
+    "terminal_sole_force_N": [
+      0.0,
+      555.821096844825
+    ],
+    "other_ground_contacts": 0,
+    "max_self_contact_N": 0.0,
+    "expected_pass": false
+  }
+]

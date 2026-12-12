@@ -1,0 +1,15 @@
+item,part_or_basis,qty,unit_low_USD,unit_high_USD,status,source
+S-type force cells,Phidgets FRC4167_0 1000 kg M12,12,55.20,60.00,quantity ten versus single published unit,https://phidgets.com/?prodid=1323
+Axial rod ends,FK CM12M before jam nuts,24,15.84,15.84,published,https://www.nationalprecision.com/products/p/rod-end-bearings/metric-series-rod-ends/commercial-industrial-rod-ends-male/cm12m/
+Acquisition,LabJack T7,1,570,570,published,https://labjack.com/products/labjack-t7
+Expansion,LabJack CB37 DB37 terminal board,1,58,58,published,https://labjack.com/products/cb37-terminal-board
+Bridge amplification,LJTick-InAmp3 201x two channels,6,75,75,published supplier base price confirm gain option,https://labjack.com/products/labjack-t7
+Displacement transducers,Gefran PY-2-C-025 spring returned 25 mm,2,334.52,334.52,published,https://us.drivemotionandcontrol.com/product/py-2-c-025/
+Steel blanks and doublers,A36 plate A500B RHS with material records for two probe frames,1,430,920,planning allowance specify final cuts after installation survey,https://www.midweststeelsupply.com/store/a36steelplate
+Spherical clevises and hardware,M12 pin double-shear blocks retainers shims and thread adapters 24 locations,1,320,780,planning allowance,
+Bridge and probe wiring,shielded cables connectors regulated excitation and anti-alias filters,1,135,390,planning allowance,
+Strain instrumentation,rosettes adhesive witness dye strain reader rental and synchronization,1,430,1600,planning allowance,
+Frame machining and inspection,shop hours two cassettes including surveyed brackets,24,85,160,planning labor USD per hour,
+Static machine and technician,external rate reference 88.68 equipment plus 75.00 operator per hour,8,163.68,163.68,published benchmark subject to lab approval and fit,https://mcl.mse.utah.edu/equipment-rates/
+Multi-axis reaction/load apparatus,guarded cell strong-floor anchors transverse actuators independent restraint and calibration,1,1800,5500,planning allowance using existing facility,
+Freight and consumables,both frames and sensors US delivery and packaging,1,140,420,planning allowance excludes tax,
